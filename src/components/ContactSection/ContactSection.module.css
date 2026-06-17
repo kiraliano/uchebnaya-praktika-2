@@ -1,0 +1,105 @@
+.contactSection {
+  background: #fff;
+  padding: 60px 0 0;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 800;
+  color: #282828;
+  margin-bottom: 32px;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.infoBox {
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 24px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.boxTitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: #8B8B8B;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.boxLink {
+  font-size: 28px;
+  font-weight: 700;
+  color: #282828;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.boxLink:hover {
+  color: #0D5C0D;
+}
+
+.boxText {
+  font-size: 24px;
+  font-weight: 700;
+  color: #282828;
+  line-height: 1.3;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.socialLink {
+  display: flex;
+}
+
+.socialIcon {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  filter: grayscale(100%);
+  transition: filter 0.2s;
+}
+
+.socialIcon:hover {
+  filter: none;
+}
+
+.mapWrapper {
+  width: 100%;
+  height: 400px;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.map {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+  .title {
+    font-size: 32px;
+  }
+}

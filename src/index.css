@@ -1,0 +1,152 @@
+/* ========================================
+   GLOBAL STYLES — index.css
+   Garden Shop
+   ======================================== */
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* CSS Variables */
+:root {
+  --color-green: #0D5C0D;
+  --color-green-light: #4CAF50;
+  --color-black: #282828;
+  --color-grey: #8B8B8B;
+  --color-grey-divider: #E0E0E0;
+  --color-light-grey: #F9F9F9;
+  --color-white: #FFFFFF;
+  --color-bg: #F5F5F5;
+  --color-discount: #228B22;
+
+  --font-family: 'Inter', sans-serif;
+
+  --container-width: 1280px;
+  --container-padding: 0 40px;
+
+  --border-radius-card: 12px;
+  --border-radius-btn: 6px;
+  --border-radius-input: 6px;
+
+  --transition: 0.2s ease;
+}
+
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-bg);
+  color: var(--color-black);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-family);
+  border: none;
+  background: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+input, select, textarea {
+  font-family: var(--font-family);
+}
+
+/* Typography */
+h1 {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--color-black);
+}
+
+h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--color-black);
+}
+
+h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-black);
+}
+
+/* Shared container */
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: var(--container-padding);
+}
+
+/* Section title with "All X" link */
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+}
+
+/* Loading / Error states */
+.loading-state,
+.error-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  font-size: 18px;
+  color: var(--color-grey);
+}
+
+/* Shared btn-green */
+.btn-green {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-green);
+  color: var(--color-white);
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: var(--border-radius-btn);
+  padding: 12px 28px;
+  transition: background-color var(--transition), transform var(--transition);
+  border: none;
+  cursor: pointer;
+}
+
+.btn-green:hover {
+  background-color: #0a4a0a;
+}
+
+/* Shared discount badge */
+.discount-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: var(--color-discount);
+  color: var(--color-white);
+  font-size: 14px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 4px;
+  z-index: 2;
+}

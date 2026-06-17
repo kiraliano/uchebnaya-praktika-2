@@ -1,0 +1,104 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 40px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logoLink {
+  flex-shrink: 0;
+}
+
+.logoImg {
+  width: 50px;
+  height: auto;
+}
+
+.nav {
+  display: flex;
+  gap: 40px;
+  flex: 1;
+  justify-content: center;
+}
+
+.navItem {
+  font-size: 18px;
+  font-weight: 500;
+  color: #282828;
+  text-decoration: none;
+  transition: color 0.2s;
+  white-space: nowrap;
+}
+
+.navItem:hover,
+.navItemActive {
+  color: #0D5C0D;
+}
+
+.basketLink {
+  flex-shrink: 0;
+}
+
+.basketWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.basketIcon {
+  width: 44px;
+  height: 44px;
+  transition: transform 0.2s;
+}
+
+.basketIcon:hover {
+  transform: scale(1.08);
+}
+
+.basketCount {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #0D5C0D;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  min-width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 5px;
+  border: 2px solid #fff;
+}
+
+@media (max-width: 900px) {
+  .inner {
+    padding: 0 20px;
+  }
+  .nav {
+    gap: 20px;
+  }
+  .navItem {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .nav {
+    display: none;
+  }
+}
